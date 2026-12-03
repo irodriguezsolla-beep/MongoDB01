@@ -85,7 +85,7 @@ public class RestExample {
     PokemonService pokemonService;
 
     @Operation(summary = "Método que saúda")
-    @PostMapping("/saudo")
+    @PostMapping("/salu2")
     public String saudo2() {
         return "Boas! parece que isto, contra todo pronostico, funciona";
     }
@@ -99,7 +99,7 @@ public class RestExample {
 
 
     @Operation(summary = "Obter todos os pokemon")
-    @GetMapping("pokemon")
+    @GetMapping("/pokemon")
     public List<Pokemon> obterPokemon() {
         return pokemonService.list();
     }
