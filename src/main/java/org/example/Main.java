@@ -1,5 +1,6 @@
 package org.example;
 
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.context.annotation.ComponentScan;
 
